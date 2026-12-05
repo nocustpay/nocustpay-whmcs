@@ -1,0 +1,18 @@
+{
+    "name": "nocustpay/nocustpay-for-whmcs",
+    "description": "Accept crypto payments in WHMCS through NoCustPay.",
+    "type": "library",
+    "license": "GPL-2.0-or-later",
+    "require": {
+        "php": ">=8.2",
+        "nocustpay/nocustpay-php": "^1.0"
+    },
+    "autoload": {
+        "psr-4": {"NoCustPayWhmcs\\": "modules/gateways/nocustpay/lib/src/"}
+    },
+    "config": {
+        "vendor-dir": "modules/gateways/nocustpay/lib/vendor",
+        "optimize-autoloader": true,
+        "sort-packages": true
+    }
+}
